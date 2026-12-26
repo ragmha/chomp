@@ -15,9 +15,6 @@ on:
       - ".github/agents/**"
       - "AGENTS.md"
       - "evals/**"
-  schedule:
-    # Nightly at 02:00 UTC
-    - cron: "0 2 * * *"
   workflow_dispatch:
 
 # Least-privilege: evals only need to read the repo and write the step summary.

@@ -10,10 +10,6 @@
 name: Watchtower
 
 on:
-  schedule:
-    # Every six hours. Frequent enough to catch drift, rare enough that the
-    # findings stay worth reading.
-    - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
